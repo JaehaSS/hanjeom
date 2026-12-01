@@ -3,13 +3,13 @@
 > 째하 픽은 영상에서 소개한 생활·가전 추천 상품의 핵심 특징, 구매 전 확인 사항, 공식 판매처 링크를 정리한 상품 모음입니다.
 > 제휴 고지: 이 페이지의 링크는 네이버 쇼핑 커넥트와 쿠팡 파트너스 활동의 일환이며, 링크로 구매하면 운영자가 일정액의 수수료를 제공받습니다.
 
-- 메인 페이지: https://hanjeom.pages.dev/
-- 사이트맵: https://hanjeom.pages.dev/sitemap.xml
+- 메인 페이지: https://hanjeom.co.kr/
+- 사이트맵: https://hanjeom.co.kr/sitemap.xml
 
 ## 추천 상품 목록
 
 ### 1+1 실바트 까리노 고농축 인덕션 사각 프라이팬 18cm 에그 계란말이 계란프라이팬
-- 상품 페이지: https://hanjeom.pages.dev/p/ig-cd70cb45ca/
+- 상품 페이지: https://hanjeom.co.kr/p/ig-cd70cb45ca/
 - 판매처: 실바트 (공식 브랜드스토어)
 - 기준 가격: 49,900원 (52% 할인)
 - 평점·리뷰: 4.84 / 5 (51,279건)
@@ -19,7 +19,7 @@
 - 판매처 링크: 네이버에서 보기 (https://naver.me/x6JFJKvb)
 
 ### 모두봄 올데이 헤어틴트 새치커버스틱 헤어마스카라 흰머리커버
-- 상품 페이지: https://hanjeom.pages.dev/p/ig-2e0dc277c4/
+- 상품 페이지: https://hanjeom.co.kr/p/ig-2e0dc277c4/
 - 판매처: 모두봄 MODUBOM (공식 브랜드스토어)
 - 기준 가격: 16,900원 (19% 할인)
 - 평점·리뷰: 4.55 / 5 (9,737건)
@@ -29,7 +29,7 @@
 - 판매처 링크: 네이버에서 보기 (https://naver.me/FtoEYrEE)
 
 ### 기미 억제 크림 잡티 팩 멜라논 미백 흑자 퓨베아 트라넥삼산 착색 전용
-- 상품 페이지: https://hanjeom.pages.dev/p/yt-2c7c2ecc11/
+- 상품 페이지: https://hanjeom.co.kr/p/yt-2c7c2ecc11/
 - 판매처: 아르미아
 - 기준 가격: 36,900원 (18% 할인)
 - 평점·리뷰: 4.64 / 5 (119건)
@@ -38,7 +38,7 @@
 - 판매처 링크: 네이버에서 보기 (https://naver.me/FYrW7Ruf)
 
 ### 알로코리아 충전식 휴대용 알밤 전기 전자 핫팩 손난로 보조배터리 5000mAh WM503
-- 상품 페이지: https://hanjeom.pages.dev/p/yt-ab1b09798b/
+- 상품 페이지: https://hanjeom.co.kr/p/yt-ab1b09798b/
 - 판매처: 알로코리아 (공식 브랜드스토어)
 - 기준 가격: 27,900원 (30% 할인)
 - 평점·리뷰: 4.89 / 5 (3,138건)
@@ -48,7 +48,7 @@
 - 판매처 링크: 네이버에서 보기 (https://naver.me/59lyEOGi)
 
 ### 제주 감귤 타이벡 타이백 조생 노지 하우스 밀감 제철과일
-- 상품 페이지: https://hanjeom.pages.dev/p/nc-cb0d840ea5/
+- 상품 페이지: https://hanjeom.co.kr/p/nc-cb0d840ea5/
 - 판매처: 과일부티크
 - 기준 가격: 19,900원 (49% 할인)
 - 평점·리뷰: 4.78 / 5 (19,076건)
