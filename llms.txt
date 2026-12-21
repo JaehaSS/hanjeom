@@ -8,6 +8,12 @@
 - 서아 픽 메인: https://hanjeom.co.kr/seoa/
 - 사이트맵: https://hanjeom.co.kr/sitemap.xml
 
+## 구조 비교·검증 가이드
+
+- 가습기 4종 구조 비교: https://hanjeom.co.kr/c/humidifier-check/ — 초음파·가열살균·접이식·무선 미니, 방 구조와 관리 습관별 적합·부적합 정리
+- 겨울 온풍기 4종 공간별 비교: https://hanjeom.co.kr/c/heater-check/ — 미니 PTC·거실 스탠드·고출력 히터·욕실 벽걸이, 사용 공간별 적합·부적합 정리
+- 바닥 청소 3종 구조 비교: https://hanjeom.co.kr/c/cleaning-check/ — 원터치 밀대·초경량 무선청소기·자동먼지비움, 집 크기와 관리 방식별 정리
+
 ## 째하 픽 추천 상품 목록
 
 ### [1+1이벤트]5in1 불스원샷 THE NEW 플래티넘 연료첨가제 500ml 휘발유
